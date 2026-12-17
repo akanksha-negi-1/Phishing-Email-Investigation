@@ -18,7 +18,7 @@ The investigations focus on identifying impersonation, deceptive content, suspic
 
 | Tool | Purpose |
 |---|---|
-| Google Admin Toolbox – Messageheader | Email header analysis |
+| Google Admin Toolbox Messageheader | Email header analysis |
 | CyberChef | Email body decoding and analysis |
 | VirusTotal | Domain and URL reputation checks |
 
